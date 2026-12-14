@@ -30,8 +30,8 @@ least cost?**
 - The simpler logistic regression did as well as the random forest, so it was chosen. It is easier to
   explain to operations teams.
 
-![What drives late shipments](outputs/late_drivers_odds_ratios.png)
-![Expedite plan](outputs/expedite_tradeoff.png)
+![What drives late shipments](outputs/late_drivers_odds_ratios.svg)
+![Expedite plan](outputs/expedite_tradeoff.svg)
 
 ## What the code does
 
@@ -52,11 +52,10 @@ Python, pandas, NumPy, scikit-learn, statsmodels, Matplotlib, Seaborn
 pip install -r requirements.txt
 python data/make_data.py      # builds data/shipments.csv
 python src/train_model.py     # trains models, writes charts and results to outputs/
+python src/svg_charts.py      # draws the two README charts as SVG
 ```
 
 Full numbers are in [outputs/results.md](outputs/results.md).
-
-A GitHub Actions workflow (`.github/workflows/run-model.yml`) reruns the whole pipeline on every code change and saves the fresh charts and results to `outputs/`.
 
 ## Next steps
 
